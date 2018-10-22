@@ -21,6 +21,7 @@ Models description:
 * notes (not required)
 * deadline (not required)
 * user
+* is_private
 * status
 
 **Actions**
@@ -42,10 +43,12 @@ Models description:
 ## Goal:
 **Attributes**
 * title
+* parent_goal
 * deadline
 * user
 * description
 * status
 * progress
+* is_private
 
 
