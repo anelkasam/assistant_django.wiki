@@ -45,10 +45,8 @@ Models description:
 * title
 * parent_goal
 * deadline
-* user
+* profile
 * description
 * status
-* progress
-* is_private
 
 
